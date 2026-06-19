@@ -1,0 +1,11 @@
+__pycache__/
+.streamlit/
+*.json
+virtual_env/
+virtualenv/
+vane/
+venv/
+ENV/
+env/
+.env
+.python-version
